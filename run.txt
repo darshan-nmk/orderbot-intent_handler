@@ -1,0 +1,3 @@
+ python .\pagekite.py 8000 aicgfom.pagekite.me
+ uvicorn main:app
+uvicorn main:app --host 0.0.0.0 --port 80
